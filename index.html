@@ -1,0 +1,365 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Bilt · Homepage options</title><style>
+*{box-sizing:border-box;scrollbar-width:none}*::-webkit-scrollbar{display:none}body{margin:0;background:#e5e5e5;font:16px/1.42 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;color:#fafafa;display:grid;place-items:center;height:100dvh}#phone{position:relative;background:#0b0b0b;width:100%;height:100dvh;overflow:hidden;isolation:isolate}main{height:100%;overflow:auto;overscroll-behavior:contain;position:relative}button,input,select{font:inherit;color:inherit;border:none;padding:0;background:none;min-width:0}button,select{cursor:pointer}button{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-align:inherit;touch-action:manipulation}button:active{opacity:.72}svg{flex:none;vertical-align:middle}h1,h2,h3,p{margin:0}h1,h2{font-size:21px;letter-spacing:-.48px;line-height:1.23;font-weight:600}h1{font-size:25px}h3{font-size:18px;font-weight:550}p,small,.small{font-size:14px;line-height:1.48}p{margin-top:5px;color:#dedede}small{display:block;color:inherit;opacity:.86}b,strong{font-weight:600}.row,.between,.dock,.bar,.rail,.chips{display:flex;align-items:center;gap:10px}.between{justify-content:space-between}.grow{flex:1}.round,.pill,.primary,.chip{background:#222;border-radius:50px;font-size:14px;font-weight:500;min-height:42px;padding:0 16px}.round{width:42px;height:42px;padding:0;flex:none}.primary,.light,.chip.on{background:#f6f6f6;color:#151515}.primary{min-height:48px;width:100%;font-size:16px;font-weight:600}.bar{position:relative;padding:0 20px 13px;height:126px;align-items:flex-end;gap:8px}.map{position:absolute;inset:0;width:100%;height:100%;background:#eee;overflow:hidden}.map>svg{width:100%;height:100%}.banner{height:178px;filter:brightness(.59)}.sheet{position:relative;border-radius:24px 24px 0 0;background:#0b0b0b;padding:32px 21px 120px;min-height:calc(100dvh - 126px)}.sheet:before{content:"";position:absolute;top:9px;left:calc(50% - 17px);width:34px;height:4px;border-radius:8px;background:#373737}.balance{display:block;background:#dedede;color:#383838;width:100%;padding:20px;border-radius:16px;margin:12px 0 39px;font-size:33px;letter-spacing:-1px;font-weight:600}.track{background:white;border-radius:10px;height:10px;margin:12px 0 8px;overflow:hidden}.track div{background:#414141;height:100%;border-radius:12px}.rail,.chips{overflow:auto;scroll-snap-type:x proximity;gap:14px;margin:32px -21px 0;padding:0 21px;scroll-padding:21px}.rail>*{scroll-snap-align:start;flex:none}.tile{width:77%;min-width:236px;height:326px;border-radius:31px;position:relative;overflow:hidden;background:#c8c8c8;color:#161616;border:1px solid #eee}.tile:first-child{border:2px solid white}.tile>.full{position:absolute;inset:0;display:block;padding:21px;align-content:start}.tile h2{font-size:22px;max-width:82%;margin-top:6px}.tile .pill{position:absolute;bottom:19px;right:19px;min-height:40px}.tile .art{position:absolute;bottom:0;left:0;width:100%;height:71%}.mark{position:absolute;right:12px;top:12px;background:#efefef;color:#181818}.dock{position:absolute;bottom:0;left:0;right:0;padding:25px 20px max(21px,env(safe-area-inset-bottom));background:linear-gradient(transparent,#0b0b0b 40%);gap:14px;pointer-events:none}.dock>*{pointer-events:auto}.nav{display:flex;border-radius:40px;padding:4px;background:#292929;border:1px solid #444;flex:1}.nav button{flex:1;height:43px;color:#aaa;border-radius:40px}.nav .on{background:#494949;color:white}.dock .round{width:51px;height:51px}.menu{position:absolute;right:20px;top:119px;z-index:6;padding:5px;background:#222;border-radius:13px;width:170px;box-shadow:0 8px 24px #0006}.menu button{width:100%;justify-content:start;padding:10px;font-size:14px}.pad{padding:62px 21px 55px}.block{margin-top:29px}.box,.line{border-radius:20px;background:#212223;padding:19px;margin-top:15px;width:100%;display:block}.line{display:flex;justify-content:space-between;min-height:68px;text-align:left}.box.light,.line.light{background:#dbdbdb;color:#414141}.box p,.line p{color:inherit}.link{text-decoration:underline;min-height:36px;font-size:14px}.chips{margin-top:14px;gap:8px}.chip{white-space:nowrap;flex:none;min-height:38px;border:1px solid #666}.search{border-radius:40px;background:#eee;color:#171717;padding:0 14px;display:flex;align-items:center;gap:8px;flex:1;height:54px}.search input{width:100%;outline:none}.search:focus-within{box-shadow:0 0 0 2px #888}.pic{display:block;position:relative;overflow:hidden;border-radius:18px;background:#c5c5c5;width:100%;aspect-ratio:1.52}.pic>.art{width:100%;height:100%}.rate{background:#eee;color:#171717;border-radius:13px 0 0 0;padding:9px 14px;position:absolute;right:0;bottom:0;font-weight:600}.entry{position:relative;padding:33px 0 22px;border-bottom:1px solid #888}.entry .mark{top:45px}.entry>button:first-child{display:block;width:100%}.entry h2{margin:18px 0 7px}.entry p{font-style:italic;margin-top:14px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}.interest{background:#d2d2d2;border:2px solid transparent;color:#303030;aspect-ratio:1;border-radius:30px;font-weight:600;font-size:20px;position:relative}.interest.on{background:#aaa;border-color:white}.interest svg{position:absolute;top:14px;right:14px}.pin{position:absolute;transform:translate(-50%,-50%);background:#fafafa;color:#151515;border:2px solid #222;box-shadow:0 3px 5px #0003}.pin.on{background:#171717;color:white;outline:2px solid white}.float{position:absolute;bottom:28px;left:16px;right:16px;padding:21px;background:#0c0c0c;border-radius:28px}.float .pic{width:88px;height:88px;flex:none}.float h3{line-height:1.15}.tabs{display:flex;justify-content:space-around;border-bottom:1px solid #aaa;padding-top:41px}.tabs button{min-height:60px;font-size:18px;font-weight:550;border-bottom:3px solid transparent}.tabs .on{border-color:white}.ring{width:176px;height:176px;margin:8px auto 19px;border-radius:50%;background:conic-gradient(#444 0 36%,#c6dfef 36%);display:grid;place-items:center}.ring div{border-radius:50%;width:156px;height:156px;background:#1e1e1e;display:grid;place-content:center;text-align:center}.ring b{font-size:26px}.switch{width:46px;height:26px;border-radius:20px;background:#555;padding:3px;flex:none}.switch:before{content:"";display:block;width:20px;height:20px;background:white;border-radius:50%}.switch.on{background:#151515}.switch.on:before{margin-left:20px}.overlay{position:absolute;inset:0;background:#0008;display:flex;align-items:end;z-index:8}.modal{width:100%;border-radius:26px 26px 0 0;padding:24px 21px 35px;background:#171717;max-height:88%;overflow:auto}.modal .line{background:#303030}.field,select{background:#eee;color:#111;border-radius:12px;padding:12px;width:100%;margin:10px 0}.field input{width:90%}.toast{position:absolute;bottom:98px;left:20px;right:20px;z-index:10;background:#eee;color:#111;border-radius:18px;padding:12px 17px;font-size:14px;box-shadow:0 3px 10px #0003}.compare{display:grid;grid-template-columns:1fr 1fr;gap:10px}.compare .box{padding:13px;min-width:0;display:flex;flex-direction:column;gap:13px}.compare h3{min-height:54px}.compare .primary{margin-top:auto}hr{border:0;border-top:1px solid #8885;margin:19px 0}.space>*+*{margin-top:15px}.art{display:block}button:focus-visible{outline:3px solid #9ec9ee;outline-offset:-3px}
+body{overflow:hidden}#phone{position:absolute;left:50%;top:50%;width:402px;height:874px;transform:translate(-50%,-50%) scale(var(--scale,1));transform-origin:center}.sheet{min-height:748px}.rail+.block{margin-top:55px}.dock{padding-bottom:25px}.tile .art{height:68%}.tile h2{max-width:81%}.float .rate{display:none}.map>svg{pointer-events:none}
+@media(min-width:520px){#phone{border-radius:43px;box-shadow:0 0 0 6px #171717,0 18px 50px #0003}}
+.sheet{-webkit-user-select:none;user-select:none}.sheet:before{background:#696969;width:42px;left:calc(50% - 21px);height:5px}.sheet>h2:first-child,.rail,.tile button{cursor:grab}.rail{scroll-snap-type:x mandatory;overscroll-behavior-x:contain}.rail:after{content:"";flex:none;width:calc(23% - 14px)}.rail .tile{scroll-snap-stop:always}.sheet:active,.rail:active,.tile button:active{cursor:grabbing}.tile button:active,.balance:active{opacity:1}.reveal{position:absolute;inset:0;background:#ddd;pointer-events:none}.reveal+.sheet{z-index:1}
+:root{--side:clamp(340px,31vw,410px)}
+#stage{position:absolute;inset:0 0 0 var(--side)}
+.folded #stage{left:0}
+#guide,#showGuide{color:#1b1b1b;background:#fff;position:fixed;z-index:20}
+#guide{inset:0 auto 0 0;width:var(--side);display:flex;flex-direction:column;border-right:1px solid #d4d4d4}
+#guide header{padding:clamp(20px,4vh,42px) 25px 18px}
+#guide h1{font-size:24px;font-weight:650;letter-spacing:-.75px}
+#guide header small{font-size:13px;color:#636363;margin:17px 0 8px;opacity:1;font-weight:500}
+#guide .meter{display:flex;gap:5px}
+.meter i{height:4px;border-radius:4px;flex:1;background:#e5e5e5}
+.meter i.filled{background:#222}
+#guide button:focus-visible,#showGuide:focus-visible{outline-color:#5583a8}
+#hideGuide{width:38px;height:38px;border-radius:50%;background:#f3f3f3}
+#taskList{flex:1;overflow:auto;padding:0 16px 14px;overscroll-behavior:contain}
+.task{border-bottom:1px solid #e9e9e9}
+.task:last-child,.task.active,.task:has(+.active){border:none}
+.task.active{background:#f3f3f3;border-radius:17px;margin:5px 0}
+.task button{width:100%;padding:18px 13px;justify-content:flex-start;gap:13px;font-size:16px;letter-spacing:-.25px;line-height:1.33;font-weight:550;text-align:left}
+.task:not(.active) button:hover{background:#fafafa;border-radius:15px}
+.task .num{flex:none;display:grid;place-items:center;width:31px;height:31px;border-radius:50%;font-size:14px;font-weight:600;border:1px solid #ccc;color:#555}
+.active .num{background:#171717;color:white;border-color:#171717}
+.active button{font-weight:650}
+.task p{color:#393939;margin:0;padding:0 18px 20px 57px;font-size:16px;line-height:1.52;letter-spacing:-.1px}
+#guide footer{display:flex;padding:18px 22px max(20px,env(safe-area-inset-bottom));gap:10px;border-top:1px solid #eee}
+#guide footer button,#showGuide{font-size:15px;border-radius:40px;height:46px;font-weight:550}
+#guide footer button{flex:1;border:1px solid #ddd}
+#guide #nextTask{background:#171717;color:white;border-color:#171717}
+#guide button:disabled{opacity:.36;cursor:default}
+#showGuide{display:none;top:18px;left:18px;padding:0 17px;box-shadow:0 1px 5px #0001}
+.folded #showGuide{display:flex}
+.folded #guide,#shade{display:none}
+@media(max-width:799px){
+:root{--side:min(390px,100vw)}
+#stage,.folded #stage{left:0;top:48px}
+#shade{display:block;position:fixed;inset:0;background:#0005;z-index:19}
+.folded #shade{display:none}
+#showGuide{top:5px;left:50%;transform:translateX(-50%);height:37px;font-size:14px;white-space:nowrap}
+#guide header{padding-top:max(16px,env(safe-area-inset-top))}
+}
+@media(max-height:745px){.task button{padding:13px 12px}.task p{padding:0 16px 16px;font-size:15px}#guide header{padding:14px 22px 10px}#guide header small{margin-top:7px}#guide footer{padding:12px 20px}}
+#layouts{position:absolute;top:14px;left:50%;transform:translateX(-50%);display:flex;width:min(96%,396px);background:#fff;padding:4px;border-radius:50px;box-shadow:0 1px 4px #0001;z-index:3;color:#444}
+#layouts button{flex:1;font-size:14px;font-weight:550;height:37px;border-radius:40px;white-space:nowrap}
+#layouts [aria-pressed=true]{color:white;background:#191919}
+#viewer{position:absolute;inset:66px 0 0}
+@media(max-width:799px){#layouts{top:0}#viewer{top:53px}}
+@media(min-width:800px) and (max-width:825px){.folded #showGuide{padding:0 10px;left:8px}}
+.nearMap{position:absolute;inset:0 0 auto;height:390px;overflow:hidden}
+.nearMap .map{height:874px;top:-70px}
+.nearMap .map>svg{opacity:.88}
+.nearMap .openMap{position:absolute;inset:0;width:100%;height:100%}
+.nearMap .marker{position:absolute;transform:translate(-50%,-50%);height:41px;border:1px solid #aaa;background:white;color:#181818;font-size:15px;font-weight:650;gap:6px;padding:0 13px;box-shadow:0 3px 8px #0002;border-radius:32px}
+.nearMap .marker:first-of-type,.nearMap .marker.chosen{background:#161616;color:white;border-color:white}
+.marker:after{content:'';width:9px;height:9px;position:absolute;left:calc(50% - 5px);bottom:-4px;transform:rotate(45deg);background:inherit}
+.nearMap .here{position:absolute;top:217px;left:193px;width:16px;height:16px;background:#333;border-radius:100%;border:3px solid #fff;box-shadow:0 0 0 11px #2222}
+.nearBar{height:106px;pointer-events:none}.nearBar button{pointer-events:auto}.nearBar .pill,.nearBar .round{background:#151515}
+.mapSpace{height:249px;pointer-events:none}
+.altSheet{padding-top:29px}.altSheet h1{font-size:24px}
+.quick{display:flex;gap:8px;overflow:auto;margin:18px -21px 0;padding:0 21px}.quick button{white-space:nowrap;flex:none;min-height:38px;padding:0 14px;background:#282828}
+.altSheet .rail{margin-top:20px}.altSheet .tile{height:235px;background:#222;color:white;border:1px solid #454545;border-radius:22px}
+.altSheet .tile .full{padding:0;display:flex;align-items:stretch;flex-direction:column;justify-content:flex-start;gap:0}
+.altSheet .tile .art{position:static;height:153px;width:100%;background:#d0d0d0}
+.altSheet .tile .caption{padding:13px 15px;text-align:left}.caption b{display:block;font-size:18px;line-height:1.2;letter-spacing:-.3px;margin-bottom:5px}
+.altSheet .tile .mark{height:36px;min-height:36px;width:36px}
+.altSheet .tile .earnTag{position:absolute;top:14px;left:13px;font-size:14px;font-weight:600;color:#161616;background:#fff;border-radius:20px;padding:6px 12px}
+.altSheet .rail+.block{margin-top:58px}.altSheet .link{color:#eee}
+.valueBar{height:110px}.valueSheet{padding-top:28px;border-radius:0}.valueSheet:before{background:#444}
+.valueBox{background:#dfdfdf;color:#181818;padding:21px 19px 16px;border-radius:23px;margin-top:16px}
+.valueBox .valueTop{width:100%;display:flex;justify-content:space-between}.valueTop strong{display:block;font-size:37px;line-height:1.18;letter-spacing:-1.25px}
+.valueTop small{font-weight:500;margin-bottom:4px}
+.miniRing{display:grid;place-items:center;width:70px;height:70px;border-radius:50%;background:conic-gradient(#222 var(--progress),#fff 0)}
+.miniRing span{width:56px;height:56px;border-radius:50%;background:#dfdfdf;display:grid;place-items:center;font-size:16px;font-weight:600}
+.valueBox hr{border-color:#bcbcbc;margin:18px 0 14px}
+.valueBox .between button{font-size:14px;gap:6px}
+.valueSheet .shortcuts{display:flex;justify-content:space-between;margin:20px 0 27px}
+.shortcuts button{font-size:14px;flex:1;flex-direction:column;gap:7px}.shortcuts span{display:grid;place-items:center;border-radius:50%;background:#252525;width:48px;height:48px}
+.valueList{margin-top:7px}.valueRow{display:flex;align-items:center;gap:12px;padding:16px 0;border-bottom:1px solid #303030}
+.valueRow .thumb{width:84px;height:85px;background:#ccc;border-radius:15px;overflow:hidden;flex:none}.thumb .art{width:100%;height:100%}
+.valueRow .grow{justify-content:flex-start;gap:13px}.valueRow b{display:block;letter-spacing:-.25px;font-size:17px;line-height:1.22}.valueRow small{margin:4px 0 5px;font-size:13px;color:#ddd}.valueRow em{font-size:14px;font-weight:550;font-style:normal;color:#fff}.valueRow .round{background:transparent;width:34px}
+.valueSheet .link{color:#ddd}.valueSheet .small{color:#ccc}
+</style>
+<button id="showGuide" aria-controls="guide"></button><div id="shade"></div>
+<aside id="guide" aria-label="Usability tasks">
+<header><div class="between"><h1>Usability tasks</h1><button id="hideGuide" aria-label="Hide tasks"></button></div><small id="stepLabel" aria-live="polite"></small><div class="meter" aria-hidden="true"></div></header>
+<div id="taskList"></div>
+<footer><button id="prevTask">Previous</button><button id="nextTask">Next task</button></footer>
+</aside>
+<div id="stage"><nav id="layouts" aria-label="Homepage layout"></nav><div id="viewer">
+<div id="phone"><main></main><div id="extra"></div><div id="popup"></div><div role="status" id="notice"></div></div></div></div><script>
+function fitPhone(){const stage=document.querySelector('#viewer'),margin=innerWidth>=520?36:0;document.documentElement.style.setProperty('--scale',Math.min(1,(stage.clientWidth-margin)/402,(stage.clientHeight-margin)/874))}
+fitPhone();addEventListener('resize',fitPhone);
+const icons={"UserRound":"<circle cx=\"12\" cy=\"8\" r=\"5\"/><path d=\"M20 21a8 8 0 0 0-16 0\"/>","CalendarDays":"<path d=\"M8 2v4\"/><path d=\"M16 2v4\"/><rect width=\"18\" height=\"18\" x=\"3\" y=\"4\" rx=\"2\"/><path d=\"M3 10h18\"/><path d=\"M8 14h.01\"/><path d=\"M12 14h.01\"/><path d=\"M16 14h.01\"/><path d=\"M8 18h.01\"/><path d=\"M12 18h.01\"/><path d=\"M16 18h.01\"/>","ChevronDown":"<path d=\"m6 9 6 6 6-6\"/>","ChevronRight":"<path d=\"m9 18 6-6-6-6\"/>","Bookmark":"<path d=\"M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z\"/>","MapPin":"<path d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\"/><circle cx=\"12\" cy=\"10\" r=\"3\"/>","House":"<path d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\"/><path d=\"M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/>","Plane":"<path d=\"M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z\"/>","WalletMinimal":"<path d=\"M17 14h.01\"/><path d=\"M7 7h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14\"/>","ConciergeBell":"<path d=\"M3 20a1 1 0 0 1-1-1v-1a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1Z\"/><path d=\"M20 16a8 8 0 1 0-16 0\"/><path d=\"M12 4v4\"/><path d=\"M10 4h4\"/>","X":"<path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/>","Check":"<path d=\"M20 6 9 17l-5-5\"/>","Navigation":"<polygon points=\"3 11 22 2 13 21 11 13 3 11\"/>","Map":"<path d=\"M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z\"/><path d=\"M15 5.764v15\"/><path d=\"M9 3.236v15\"/>","List":"<path d=\"M3 5h.01\"/><path d=\"M3 12h.01\"/><path d=\"M3 19h.01\"/><path d=\"M8 5h13\"/><path d=\"M8 12h13\"/><path d=\"M8 19h13\"/>","Search":"<path d=\"m21 21-4.34-4.34\"/><circle cx=\"11\" cy=\"11\" r=\"8\"/>","SlidersHorizontal":"<path d=\"M10 5H3\"/><path d=\"M12 19H3\"/><path d=\"M14 3v4\"/><path d=\"M16 17v4\"/><path d=\"M21 12h-9\"/><path d=\"M21 19h-5\"/><path d=\"M21 5h-7\"/><path d=\"M8 10v4\"/><path d=\"M8 12H3\"/>","Coffee":"<path d=\"M10 2v2\"/><path d=\"M14 2v2\"/><path d=\"M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1\"/><path d=\"M6 2v2\"/>","Dumbbell":"<path d=\"M17.596 12.768a2 2 0 1 0 2.829-2.829l-1.768-1.767a2 2 0 0 0 2.828-2.829l-2.828-2.828a2 2 0 0 0-2.829 2.828l-1.767-1.768a2 2 0 1 0-2.829 2.829z\"/><path d=\"m2.5 21.5 1.4-1.4\"/><path d=\"m20.1 3.9 1.4-1.4\"/><path d=\"M5.343 21.485a2 2 0 1 0 2.829-2.828l1.767 1.768a2 2 0 1 0 2.829-2.829l-6.364-6.364a2 2 0 1 0-2.829 2.829l1.768 1.767a2 2 0 0 0-2.828 2.829z\"/><path d=\"m9.6 14.4 4.8-4.8\"/>","ShoppingBag":"<path d=\"M16 10a4 4 0 0 1-8 0\"/><path d=\"M3.103 6.034h17.794\"/><path d=\"M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z\"/>","Heart":"<path d=\"M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5\"/>","Utensils":"<path d=\"M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2\"/><path d=\"M7 2v20\"/><path d=\"M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7\"/>","Crosshair":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><line x1=\"22\" x2=\"18\" y1=\"12\" y2=\"12\"/><line x1=\"6\" x2=\"2\" y1=\"12\" y2=\"12\"/><line x1=\"12\" x2=\"12\" y1=\"6\" y2=\"2\"/><line x1=\"12\" x2=\"12\" y1=\"22\" y2=\"18\"/>","ArrowUpRight":"<path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/>","Ellipsis":"<circle cx=\"12\" cy=\"12\" r=\"1\"/><circle cx=\"19\" cy=\"12\" r=\"1\"/><circle cx=\"5\" cy=\"12\" r=\"1\"/>","Info":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 16v-4\"/><path d=\"M12 8h.01\"/>","CreditCard":"<rect width=\"20\" height=\"14\" x=\"2\" y=\"5\" rx=\"2\"/><line x1=\"2\" x2=\"22\" y1=\"10\" y2=\"10\"/>","ArrowLeftRight":"<path d=\"M8 3 4 7l4 4\"/><path d=\"M4 7h16\"/><path d=\"m16 21 4-4-4-4\"/><path d=\"M20 17H4\"/>","CircleCheck":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m9 12 2 2 4-4\"/>","Plus":"<path d=\"M5 12h14\"/><path d=\"M12 5v14\"/>","Minus":"<path d=\"M5 12h14\"/>","Clock":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 6v6l4 2\"/>","Star":"<path d=\"M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z\"/>","Gift":"<path d=\"M12 7v14\"/><path d=\"M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8\"/><path d=\"M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5\"/><rect x=\"3\" y=\"7\" width=\"18\" height=\"4\" rx=\"1\"/>","Armchair":"<path d=\"M19 9V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v3\"/><path d=\"M3 16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V11a2 2 0 0 0-4 0z\"/><path d=\"M5 18v2\"/><path d=\"M19 18v2\"/>","Bike":"<circle cx=\"18.5\" cy=\"17.5\" r=\"3.5\"/><circle cx=\"5.5\" cy=\"17.5\" r=\"3.5\"/><circle cx=\"15\" cy=\"5\" r=\"1\"/><path d=\"M12 17.5V14l-3-3 4-3 2 3h2\"/>","Leaf":"<path d=\"M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z\"/><path d=\"M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12\"/>","Ticket":"<path d=\"M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z\"/><path d=\"M13 5v2\"/><path d=\"M13 17v2\"/><path d=\"M13 11v2\"/>","Percent":"<line x1=\"19\" x2=\"5\" y1=\"5\" y2=\"19\"/><circle cx=\"6.5\" cy=\"6.5\" r=\"2.5\"/><circle cx=\"17.5\" cy=\"17.5\" r=\"2.5\"/>"}
+const $=s=>document.querySelector(s),main=$('main'),extra=$('#extra'),pop=$('#popup'),notice=$('#notice')
+const I=(n,z=21,f=false)=>`<svg aria-hidden="true" width="${z}" height="${z}" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="${f?'currentColor':'none'}">${icons[n]}</svg>`
+const B=(a,t,c='',l='')=>`<button data-do="${a}" class="${c}" ${l?'aria-label="'+l+'"':''}>${t}</button>`,R=(a,i,l,c='')=>B(a,I(i), 'round '+c,l),P=(a,t)=>B(a,t,'primary block'),row=(a,b)=>`<div class="between"><span>${a}</span><span>${b}</span></div>`,rep=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('')
+function map(bg=false){return `<div class="map ${bg?'banner':''}"><svg viewBox="0 0 402 ${bg?178:874}" preserveAspectRatio="xMidYMid slice"><rect width="402" height="874" fill="#ddd"/><g transform="rotate(-8 201 300)" stroke="#fafafa" stroke-width="7">${rep(19,i=>`<path d="M-120 ${i*54}h710"/>`)}${rep(8,i=>`<path d="M${i*92-100} -50v1050"/>`)}<path d="M-50 315L440 55M-30 767L450 488" stroke-width="13"/><path stroke="#aaa" stroke-width="44" fill="none" d="M-80 105Q125 -68 295 41T530 109"/><path stroke="#fff" stroke-width="12" d="M269 -50L186 155V900" fill="none"/><g fill="#888" stroke="none" font-size="11" letter-spacing="1"><text x="50" y="213">EAGLE ST</text><text x="254" y="321">GREEN ST</text><text x="45" y="429">INDIA ST</text><text x="236" y="537">JAVA ST</text><text transform="translate(190 485) rotate(-90)">FRANKLIN ST</text><text transform="translate(356 452) rotate(-90)">MANHATTAN AVE</text></g></g></svg></div>`}
+function art(id){
+let gym=[1,2].includes(id)
+return `<svg class="art" aria-hidden="true" viewBox="0 0 300 215" preserveAspectRatio="xMidYMax slice" stroke="#393939" stroke-width="1.7" stroke-linejoin="round" fill="none">
+${gym?`<path d="M0 135H300M0 146H300M0 198L300 153M0 170L300 210"/><path fill="#888" d="M194 10h12v143h-12z"/><rect x="124" y="15" width="148" height="90" rx="7" fill="#eee"/><rect x="131" y="22" width="134" height="76" rx="4"/><path d="M169 87V52h58v35Z"/><path fill="#aaa" d="M161 86h74l-15 43h-44z"/>${rep(5,j=>`<path d="M${163+j*13} 87l15 41M${234-j*13} 87l-15 41"/>`)}<rect x="156" y="82" width="84" height="7" rx="3" fill="#333"/><ellipse cx="84" cy="188" rx="73" ry="7" fill="#777" stroke="none"/><g transform="rotate(-26 83 131)" stroke-width="3"><circle cx="83" cy="131" r="58" fill="#aaa"/><path d="M25 131H141M83 73V189M44 88Q96 129 44 174M122 88Q70 129 122 174"/></g>`:
+`<path fill="#999" d="M14 180V46h273v134"/><path fill="#eee" d="M25 177V56h251v121"/><path fill="#666" d="M37 161V79h133v82zM187 179V79h77v100"/><g stroke="#bbb" stroke-width="4"><path d="M59 139l40-40m-27 45l25-25m112 14l29-29m-18 33l17-17"/></g><path stroke="#eee" stroke-width="5" d="M81 87v74m45 0V87m61 62h77"/><path fill="#eee" d="M31 37h238l24 42H7z"/>${rep(13,i=>`<path fill="${i%2?'#eee':'#555'}" d="M${31+i*18.3} 37h18.3L${29+i*22} 79v6q-11 19-22 0v-6Z"/>`)}<path d="M30 37h240v-8H30zM0 180h300M0 194h300" fill="#aaa"/><g fill="#eee"><path d="M47 182l10-55h39l9 55z"/><path fill="#444" d="M51 181l8-54h39l-8 54z"/><path stroke="white" d="M65 142h22m-24 7h21m-22 7h16"/><path d="M121 145h60v5h-60zM151 150v29m-19 0h38M112 132l6 30h18v19m-18-19l-4 19m78-49l-6 30h-18v19m18-19l4 19"/><path d="M140 133h15v11h-15zm15 2q12 3 0 7"/></g>${[21,272].map(x=>`<g transform="translate(${x} 151)"><path d="M0 0Q-42-54-7-24Q-9-82 5-31Q40-59 9-8L4 0Z" fill="#555"/><path fill="#eee" d="M-15-5h30l-5 37h-20z"/></g>`).join('')}`}</svg>`}
+const data=[
+['Le Fanfare','Dining',5,.5,40,'A warm Greenpoint Italian spot featuring homemade pasta and live jazz.','Utensils','Dinner for two'],
+['Swish House New York','Fitness',3,.5,30,'A basketball-inspired fitness class with shooting drills and small-team games.','Dumbbell','Swish House 3×3'],
+['Northside Pilates','Fitness',4,.8,36,'A small-group reformer class with guided strength and mobility exercises.','Dumbbell','Reformer flow'],
+['Franklin Coffee','Coffee',2,.2,6,'A neighborhood coffee shop serving espresso and fresh pastries.','Coffee','Coffee and pastry'],
+['Willow Market','Shopping',2,.4,25,'Everyday groceries and locally made pantry staples.','ShoppingBag','Groceries'],
+['Greenpoint Living','Home',3,.9,45,'Housewares and handmade ceramics from Brooklyn makers.','House','Home goods'],
+['Still Studio','Wellness',3,.6,24,'A guided evening meditation and gentle stretching session.','Leaf','Guided meditation'],
+['Eagle Café','Coffee',3,.3,8,'A quiet corner café with house-roasted coffee and breakfast sandwiches.','Coffee','Breakfast'],
+['Milton Kitchen','Dining',3,.7,35,'Seasonal plates and a relaxed dining room close to the waterfront.','Utensils','Dinner for two']
+].map(([name,cat,rate,dist,cost,desc,icon,item],id)=>({name,cat,rate,dist,cost,desc,icon,item,id}))
+const cats=['Dining','Fitness','Coffee','Shopping','Home','Wellness'],dates=['Today','Mon, Jan 4','Tue, Jan 5'],areas=['Greenpoint','Williamsburg','Long Island City']
+let s={page:'home',area:0,near:false,saved:[0,2],prefs:[],history:false,hidden:[],points:60400,credit:40,book:[],card:0,enrolled:false,digest:'Off',goal:'More points'},v={},stack=[],draft=[],timer
+const fmt=n=>n.toLocaleString('en-US'),dist=d=>s.area<0?"Distance unavailable":(d.dist+[0,1.1,1.6][s.area]).toFixed(1)+' mi',saved=id=>s.saved.includes(id),mark=id=>B('save:'+id,I('Bookmark',21,saved(id)),'round mark',(saved(id)?'Unsave ':'Save ')+data[id].name),pic=d=>`<div class="pic">${art(d.id)}<span class="rate">${d.rate}X Bilt points</span></div>`,close=()=>R('back','X','Close'),area=()=>areas[s.area]||'your area'
+function ranked(){return data.filter(d=>!s.hidden.includes(d.id)).sort((a,b)=>score(b)-score(a))}
+function score(d){return (s.history&&d.id===3?20:0)+(s.prefs.includes(d.cat)?10:0)+(s.goal==='Fitness credits'&&d.cat==='Fitness'?5:0)+(s.near?1-d.dist:0)}
+function why(d){return s.history&&d.id===3?'You bought coffee here three times last month.':s.prefs.includes(d.cat)?'Because you chose '+d.cat.toLowerCase()+' as an interest.':s.goal==='Fitness credits'&&d.cat==='Fitness'?'Matches your fitness credit preference.':'A neighborhood pick near '+area()+'.'}
+function header(pref=false){return map(true)+`<div class="bar">${pref?close():R('profile','UserRound','Profile and interests')}<div class="grow"></div>${R('calendar','CalendarDays','Bookings')}${B('menu',(s.page==='saved'?'Saved':s.near?(s.area===0?'Near me':area()):s.area===0?'My home':s.area<0?'Location':area())+I('ChevronDown',17),'pill')}</div>`}
+function dock(active){extra.innerHTML=`<div class="dock"><div class="nav">${[['map','MapPin','Neighborhood'],['home','House','Home'],['travel','Plane','Travel'],['status','brick','Rewards'],['wallet','WalletMinimal','Wallet']].map(([a,i,l])=>B(a,i==='brick'?'<svg width="25" height="25" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2"><circle cx="13" cy="13" r="11"/><path d="M6 9h14M6 13h14M6 17h14M10 9v4m6 0v4"/></svg>':I(i,24,a===active),' '+(a===active?'on':''),l)).join('')}</div>${R('concierge','ConciergeBell','Concierge','light')}</div>`}
+function tile(d,sv){return `<div class="tile">${B((sv?'detail:':'explore:')+d.id,`${art(d.id)}<div style="position:absolute;top:20px;left:19px;right:15px"><span class="small">${d.rate}X Bilt points · ${d.cat}</span><h2>${d.name}</h2></div><span class="pill light row">${sv?'Book':'Explore rewards'} ${I('ArrowUpRight',17)}</span>`,'full')}${mark(d.id)}</div>`}
+let layout=location.hash==='#value'?2:location.hash==='#original'?0:1
+function layoutTabs(){
+ $('#layouts').innerHTML=['Original','A · Nearby','B · Rewards'].map((name,i)=>'<button data-layout="'+i+'" aria-pressed="'+(i===layout)+'">'+name+'</button>').join('')
+}
+$('#layouts').onclick=e=>{
+ const btn=e.target.closest('[data-layout]');if(!btn||settling)return
+ layout=Number(btn.dataset.layout);layoutTabs();notice.innerHTML='';act('home')
+}
+layoutTabs()
+function nearbyHome(list){
+ const pos=[[22,44],[70,39],[75,73],[30,78]]
+ const pins=list.slice(0,4).map((d,i)=>`<button class="marker ${i===0?'chosen':''}" aria-label="View ${d.name} on map" data-do="place:${d.id}" style="left:${pos[i][0]}%;top:${pos[i][1]}%">${I(d.icon,18)} ${d.rate}X</button>`).join('')
+ const cards=list.map(d=>`<div class="tile">${B('detail:'+d.id,art(d.id).replace('xMidYMax slice','xMidYMid slice')+'<span class="earnTag">'+d.rate+'X points</span><span class="caption"><b>'+d.name+'</b><small>'+d.cat+' · '+dist(d)+'</small></span>','full')}${mark(d.id)}</div>`).join('')
+ return `<div class="nearMap">${map()}${B('map','','openMap','Open neighborhood map')}<span class="here"></span>${pins}</div>
+ <div class="bar nearBar">${R('profile','UserRound','Profile and interests')}${B('status',fmt(s.points)+' pts','pill')}<span class="grow"></span>${B('menu',(s.area<0?'Location':area())+I('ChevronDown',16),'pill')}</div>
+ <div class="mapSpace"></div><section class="sheet altSheet"><div class="between"><h1>Explore nearby</h1>${B('list','See all','link')}</div>
+ <p>${s.prefs.length?'Based on your interests':'Curated by your concierge'}</p>
+ <div class="quick">${['Dining','Fitness','Coffee','Shopping','Home','Wellness'].map((c,i)=>B('browse:'+c,I(['Utensils','Dumbbell','Coffee','ShoppingBag','House','Leaf'][i],17)+c,'pill')).join('')}</div>
+ ${list.length?'<div class="rail">'+cards+'</div>':'<p class="block">No nearby offers to show.</p>'}
+ <div class="block"><h2>Your neighborhood</h2>${line('saved','Saved rewards','Bookmark')}${line('prefs','Your interests','Heart')}${line('calendar','Your bookings','CalendarDays')}${line('privacy','Find rewards at familiar places','Coffee')}</div></section>`
+}
+function rewardsHome(list){
+ const pct=Math.min(100,Math.round(s.points/750))
+ const rows=list.map(d=>`<div class="valueRow">${B('detail:'+d.id,'<span class="thumb">'+art(d.id)+'</span><span><b>'+d.name+'</b><small>'+d.cat+' · '+dist(d)+'</small><em>'+d.rate+'X · '+earn(d,d.cost)+' pts on $'+d.cost+'</em></span>','grow')}${B('save:'+d.id,I('Bookmark',21,saved(d.id)),'round',(saved(d.id)?'Unsave ':'Save ')+d.name)}</div>`).join('')
+ return `<div class="bar valueBar">${R('profile','UserRound','Profile and interests')}<div class="grow"></div>${R('calendar','CalendarDays','Bookings')}${B('menu',(s.area<0?'Location':area())+I('ChevronDown',16),'pill')}</div>
+ <section class="sheet valueSheet"><div class="between"><h1>Your rewards</h1>${B('status','Gold '+I('ChevronRight',16),'link')}</div>
+ <div class="valueBox">${B('pointsTab','<span><small>Available points</small><strong>'+fmt(s.points)+'</strong></span><span class="miniRing" style="--progress:'+pct+'%" aria-label="'+pct+'% of 75,000 point goal"><span>'+pct+'%</span></span>','valueTop')}
+ <hr><div class="between">${B('creditsTab',I('Dumbbell',18)+'$'+s.credit+' fitness credit')}${B('pointsTab','75,000 pt goal '+I('ChevronRight',15))}</div></div>
+ <div class="shortcuts">${[['map','MapPin','Nearby'],['saved','Bookmark','Saved'],['pointsTab','Clock','Activity'],['prefs','Heart','Interests']].map(([a,i,n])=>B(a,'<span>'+I(i,22)+'</span>'+n)).join('')}</div>
+ <div class="between"><h2>Picked for you</h2>${B('list','See all','link')}</div><div class="small">Estimated points on sample purchases</div>
+ <div class="valueList">${rows||'<p>No recommendations yet.</p>'}</div>${line('privacy','Find rewards at familiar places','Coffee')}</section>`
+}
+
+function home(sv){dock('home');let list=sv?s.saved.map(i=>data[i]):ranked()
+if(!sv&&layout)return layout===1?nearbyHome(list):rewardsHome(list)
+return header()+`<section class="sheet"><h2>${sv?'Your saved rewards':'Your rewards'}</h2>${sv?'<p>Opportunities to revisit</p>':B('status',row(fmt(s.points)+' points',I('ChevronRight'))+'<div class="track"><div style="width:'+Math.min(100,s.points/750)+'%"></div></div>','balance')+'<h2>Make more of your spending</h2><p>'+(s.history&&!s.hidden.includes(3)?'You visited Franklin Coffee 3 times last month':s.prefs.length?'Based on your interests':'Curated by your concierge')+'</p>'}
+${list.length?`<div class="rail">${list.map(d=>tile(d,sv)).join('')}</div>`:'<p class="block">No rewards here yet.</p>'}
+<div class="block"><h2>${sv?'Nearby offers':'Concierge services'}</h2><p>Find rewards and book your next reservation or fitness class.</p>${line('list','Explore all rewards','List')}${line('fitness','Book your next class','Dumbbell')}${line('prefs','Your interests','Heart')}${line('privacy','Find rewards at familiar places','Coffee')}</div></section>`}
+function line(a,t,i='ChevronRight'){return B(a,I(i)+'<span class="grow">'+t+'</span>'+I('ChevronRight',17),'line')}
+function results(){return ranked().filter(d=>(!v.cat||d.cat===v.cat)&&(!v.high||d.rate>=3)&&(!v.close||+dist(d).split(' ')[0]<=.5)&&(!v.curated||!s.prefs.length||s.prefs.includes(d.cat))&&[d.name,d.cat,d.desc,'Greenpoint',d.item].join(' ').toLowerCase().includes((v.q||'').trim().toLowerCase()))}
+function discover(m){let list=results(),d=list.find(x=>x.id===v.id)||list[0];let content=m?map()+list.map((x,j)=>`<button data-do="pin:${x.id}" aria-label="${x.name}" class="round pin ${x===d?'on':''}" style="left:${[34,68,21,54,82,37,58,14,83][x.id]}%;top:${[32,39,53,49,30,61,27,41,57][x.id]}%">${I(x.icon)}</button>`).join(''):''
+return content+`<section class="pad" style="position:relative;pointer-events:none;padding-bottom:0"><div style="pointer-events:auto"><div class="row" style="gap:5px">${R('back','X','Close',m?'':'light')}<label class="search" style="${m?'background:#202020;color:white':''}">${I('Search',19)}<input aria-label="Search rewards" type="search" placeholder="Search ${area()}" id="query"></label>${R('view',m?'List':'Map',m?'List view':'Map view',m?'':'light')}</div>
+<div class="chips">${B('filters',I('SlidersHorizontal',16)+(v.high||v.close?'Filtered':'Filters'),'chip '+(m?'':'on'))}${(v.cat?[v.cat,...cats.filter(c=>c!==v.cat)]:cats).map(c=>B('cat:'+c,c+(v.cat===c?I('X',14):''),'chip '+((v.cat===c)!==!m?'on':''))).join('')}${B('curated','Curated by your concierge','chip '+(v.curated?'on':''))}</div>
+${!list.length?'<div class="box">No matching rewards.'+P('clear','Clear filters')+'</div>':''}
+${m?'':list.map(x=>`<div class="entry">${B('detail:'+x.id,pic(x)+'<h2>'+x.name+'</h2><div class="small">'+row(I('MapPin',16)+' Greenpoint ('+dist(x)+')',x.cat)+'</div><p>'+x.desc+'</p>')}${mark(x.id)}<div class="between">${B('compare:'+x.id,'Compare','link')}${R('feedback:'+x.id,'Ellipsis','Recommendation feedback')}</div></div>`).join('')+'<div style="height:70px"></div>'}</div></section>`+(m&&d?`<div class="float"><div class="row">${B('detail:'+d.id,'<div class="pic">'+art(d.id)+'</div><div><h3>'+d.name+'</h3><p>'+d.rate+'X Bilt points · '+dist(d)+'</p></div>','grow')}${R('loc','Navigation','Location')}</div><p style="margin:12px 0 17px"><i>${d.desc}</i></p><div class="row">${B('save:'+d.id,I('Bookmark',20,saved(d.id)),'round','Save offer')}${B('detail:'+d.id,bookable(d)?'Check availability':'View reward','primary')}</div></div>`:'')}
+const bookable=d=>['Dining','Fitness','Wellness'].includes(d.cat),fit=d=>d.cat==='Fitness',eligible=d=>!s.card&&(d.id!==2||s.enrolled),money=n=>'$'+n.toFixed(2),earn=(d,n)=>Math.floor(n*d.rate),cards=['Bilt Palladium','Other linked card']
+function eligibility(d){return `<div class="box"><h3>${eligible(d)?'Eligible at this location':s.card?'Card not eligible':'Enrollment required'}</h3><p>Greenpoint · ${d.name}</p><select id="card" aria-label="Payment card">${cards.map((c,j)=>`<option ${j===s.card?'selected':''}>${c}</option>`).join('')}</select><p>${s.card?'Select Bilt Palladium to earn this reward.':!eligible(d)?'Enroll before paying to earn 4X points.':bookable(d)?'Use this card at checkout. Points apply to the amount paid by card.':'Pay in person with this card. Points are added automatically.'}</p>${!s.card&&!eligible(d)?P('enroll','Enroll in offer'):''}</div>`}
+function estimate(d){return `<div class="box"><label for="spend">Planned spend</label><div class="field">$ <input type="number" id="spend" min="0" max="99999" step=".01" inputmode="decimal" value="${v.amount??d.cost}"></div><h3 id="estimate" aria-live="polite">${estimateText(d,v.amount??d.cost)}</h3><p>Estimated at ${d.rate} points per dollar on an eligible card. Points don’t reduce the price.</p>${B('compare:'+d.id,'Compare rewards '+I('ArrowLeftRight',17),'link block')}</div>`}
+function estimateText(d,n){return n===''||+n<0||+n>99999?'Enter an amount from $0 to $99,999':money(+n)+' · '+fmt(earn(d,+n))+' estimated points'}
+function detail(d){let title=fit(d)?'Book a class':d.cat==='Dining'?'Book a table':'Book a session'
+return `<section class="pad"><div class="between">${close()}${B('save:'+d.id,I('Bookmark',19,saved(d.id))+(saved(d.id)?'Saved':'Save'),'pill')}</div><div style="margin:24px 0 28px">${pic(d)}</div><h2>${d.name}</h2><div class="small" style="margin:12px 0">${row('Greenpoint ('+dist(d)+')',d.cat)}</div><p>${d.desc} ${B('more',v.more?'less':'more','link')}</p>${v.more?'<p>'+why(d)+' Open daily in Greenpoint. Offer valid through Jan 31.</p>':''}<h3 class="block">Your benefits</h3><div class="box" style="padding:28px 24px"><h1 style="font-size:30px">${d.rate}X Bilt Points</h1><p>with your Bilt Palladium card</p><p>${why(d)}</p>${B('compare:'+d.id,'Compare rewards','link')}</div>
+${bookable(d)?`<h3 class="block">${title}</h3><p>Date</p><div class="chips">${dates.map((t,j)=>B('date:'+j,t,'chip '+((v.day||0)===j?'on':''))).join('')}</div>${line('review',d.item+'<small>'+time(d)+' · '+money(d.cost)+(d.cat==='Dining'?' estimated':'')+'</small>',d.icon)}`:''}
+<h3 class="block">Reward estimate</h3>${estimate(d)}<h3 class="block">Your eligibility</h3>${eligibility(d)}${P(bookable(d)?'review':'pay',bookable(d)?'Review booking':'Simulate purchase')}${B('feedback:'+d.id,'Hide this recommendation','link block')}</section>`}
+function time(d){return (d.cat==='Dining'?'7:00 PM':v.day===2?'5:00 PM':'6:00 PM')+' · '+dates[v.day||0]}
+function compare(d){let other=data[v.other]||data.find(x=>x.cat===d.cat&&x!==d)||data.find(x=>x!==d)
+return `<section class="pad">${close()}<h1 class="block">Compare rewards</h1><p>Prices are per person for classes. Dining and shopping amounts are estimates.</p><div class="compare">${[d,other].map(x=>`<div class="box"><div class="pic">${art(x.id)}</div><h3>${x.name}</h3><small>${x.item}</small><div><small>${fit(x)?'Class price':'Estimated cost'}</small><b>${money(x.cost)}</b></div><div><small>Estimated points</small><b>${earn(x,x.cost)} pts · ${x.rate}X</b></div><div><small>Distance</small>${dist(x)}</div><p>${fit(x)&&s.credit?'Fitness credit available':'Points only'}</p><small>${eligible(x)?'Eligible':s.card?'Change card':'Enroll first'}</small>${B('choose:'+x.id,'Choose','primary','Choose '+x.name)}</div>`).join('')}</div><label class="block" style="display:block">Compare with<select id="other">${data.filter(x=>x!==d).map(x=>`<option value="${x.id}" ${x===other?'selected':''}>${x.name}</option>`).join('')}</select></label>${P('list','Neither · Back to results')}</section>`}
+function totals(d){let price=bookable(d)?d.cost:Number(v.amount??d.cost),credit=v.mode==='credit'?Math.min(s.credit,price):0,pts=v.mode==='points'?Math.min(Math.round(price*100),s.points):0,cash=Math.max(0,price-credit-pts/100);return {price,credit,pts,cash,earned:eligible(d)?earn(d,cash):0}}
+function review(d){let t=totals(d),opt=(a,n,sub,i)=>B('mode:'+a,I(i,28)+'<span class="grow"><b>'+n+'</b><small>'+sub+'</small></span><span class="switch '+(v.mode===a?'on':'')+'"></span>','line light')
+return `<section class="pad">${close()}<h1 class="block">Review and pay</h1><div class="box light space" style="padding:26px 18px;margin-top:28px"><div class="row" style="margin-bottom:30px"><div class="pic" style="width:78px;height:76px;flex:none">${art(d.id)}</div><div><h3>${d.item}</h3><small>${d.name}</small><p>${bookable(d)?time(d):'Greenpoint'}</p></div></div>${row('Subtotal',money(t.price))}${t.credit?row('Fitness credit','−'+money(t.credit)):t.pts?row('Bilt Points','−'+money(t.pts/100)):''}<hr>${row('<b>Estimated total</b>','<b>'+money(t.cash)+'</b>')}${row('Estimated points earned',fmt(t.earned))}</div><h3 class="block">Pay with</h3>${fit(d)&&s.credit?opt('credit','Up to $'+s.credit+' fitness credit','Redeem for December','Dumbbell'):''}${s.points?opt('points','Bilt Points',fmt(Math.min(s.points,Math.round(t.price*100)))+' points for '+money(Math.min(t.price,s.points/100))+' off','Gift'):''}<p>Choose one benefit. Only the remaining card payment earns points.</p>${eligibility(d)}<p class="block">Practice checkout. No real payment or reservation will be made.</p>${P('confirm',(bookable(d)?'Confirm booking':'Confirm purchase')+' · '+money(t.cash))}</section>`}
+function activity(){return '<h2 class="block">Recent activity</h2><p>Today</p>'+s.book.map((x,j)=>line('receipt:'+j,data[x.id].name+'<small>'+money(x.cash)+' · '+x.earned+' pts pending</small>','Clock')).join('')+line('posted','Franklin Coffee<small>$6.00 · 12 pts posted</small>','Coffee')+line('missing','Missing a reward?','Info')}
+function status(){dock('status');let tab=v.tab||'Status';return `<div class="tabs">${['Points','Credits','Status'].map(t=>B('tab:'+t,t,tab===t?'on':'')).join('')}</div><section style="padding:0 21px 135px">${tab==='Status'?`<div class="box" style="margin:54px auto 38px;max-width:278px;background:#1e1e1e"><div class="ring"><div>${I('Star',24)}<b>128,056</b>Points</div></div><b class="small">Progress to Platinum</b><p>Earn 71,944 more qualifying points by Dec 31 to reach Platinum.</p></div><h2>Your status · Gold</h2><p>Annual qualifying points include points you’ve already redeemed.</p>`:tab==='Points'?`<h1 class="block">${fmt(s.points)} points</h1><p>Available to redeem · 75,000 point goal</p><div class="box space">${row('Posted this month','1,240 pts')}${row('Neighborhood rewards','240 pts')}${row('Pending',s.book.reduce((n,x)=>n+x.earned,0)+' pts')}${row('Redeemed today',s.book.reduce((n,x)=>n+x.pts,0)+' pts')}</div>`: `<h1 class="block">Your credits</h1><div class="box"><h2>${money(s.credit)} fitness credit</h2><p>Available through Dec 31</p>${P('fitness','Find a class')}</div>${line('savings','Everyday savings','Percent')}`}${activity()}</section>`}
+function prefs(){extra.innerHTML='<div class="dock">'+B('apply','Save interests','primary')+R('back','X','Skip')+'</div>';return header(true)+`<section class="sheet"><div class="between"><div><h2>Your interests</h2><p>Help us curate your rewards</p></div>${R('loc','MapPin','Location','light')}</div><div class="grid">${cats.map(c=>B('interest:'+c,c+(draft.includes(c)?I('Check'):' '),'interest '+(draft.includes(c)?'on':''))).join('')}</div><h3 class="block">Preferred benefit</h3><select id="goal">${['More points','Fitness credits'].map(g=>'<option '+(v.goal===g?'selected':'')+'>'+g+'</option>').join('')}</select>${B('back','Skip for now','link')}</section>`}
+function receipt(x){return `<div class="box space"><h3>${data[x.id].name}</h3><p>${x.when}</p>${row('Paid by card',money(x.cash))}${row('Credit used',money(x.credit))}${row('Points redeemed',fmt(x.pts))}${row('Pending points',x.earned)}</div>`}
+function render(keep=false){let top=keep?main.scrollTop:0,scroll=keep?$('.rail')?.scrollLeft:0;extra.innerHTML=pop.innerHTML='';let d=data[v.id],page=s.page
+main.innerHTML=({home:()=>home(false),saved:()=>home(true),list:()=>discover(false),map:()=>discover(true),detail:()=>detail(d),review:()=>review(d),compare:()=>compare(d),prefs,status,done:()=>'<section class="pad">'+I('CircleCheck',46)+'<h1 class="block">'+(bookable(d)?'Booking confirmed':'Purchase complete')+'</h1><p>Simulation only. No charge was made.</p>'+receipt(s.book[0])+P('status','View rewards activity')+P('home','Back home')+'</section>'})[page]()
+main.scrollTop=top;if($('.rail'))$('.rail').scrollLeft=scroll||0;if($('#query'))$('#query').value=v.q||''
+document.querySelectorAll('.switch').forEach(el=>{el.parentElement.setAttribute('role','switch');el.parentElement.setAttribute('aria-checked',el.classList.contains('on'))})
+}
+function go(page,obj={}){stack.push([s.page,v,main.scrollTop,$('.rail')?.scrollLeft]);s.page=page;v=obj;render()}
+function back(){if(pop.innerHTML){pop.innerHTML='';return}let [page,obj,y,x]=stack.pop()||['home',{},0];s.page=page;v=obj;render();main.scrollTop=y;if($('.rail'))$('.rail').scrollLeft=x||0}
+function modal(title,body){pop.innerHTML='<div class="overlay"><div class="modal" role="dialog" aria-modal="true"><div class="between"><h2>'+title+'</h2>'+close()+'</div>'+body+'</div></div>'}
+function toast(t){clearTimeout(timer);notice.innerHTML='<div class="toast">'+t+'</div>';timer=setTimeout(()=>notice.innerHTML='',4000)}
+function reset(){location.reload()}
+function act(a,k){let id=Number(k),d=data[v.id];pop.innerHTML='';switch(a){
+case 'place':go('map',{id});break
+case 'browse':go('list',{cat:k});break
+case 'pointsTab':go('status',{tab:'Points'});break
+case 'creditsTab':go('status',{tab:'Credits'});break
+case 'home':stack=[];s.page='home';v={};render();break
+case 'profile':modal('Your profile',line('prefs','Your interests','Heart')+line('loc','Location · '+area(),'MapPin')+line('privacy','Spending insights','CreditCard')+line('digest','Rewards digest · '+s.digest,'CalendarDays')+line('saved','Saved rewards','Bookmark')+B('restart','Reset prototype','link block'));break
+case 'restart':modal('Reset prototype?','<p>Start a fresh test with the original offers, points and preferences.</p>'+P('reset','Start over'));break
+case 'reset':reset();break
+case 'digest':modal('Rewards digest','<p>Preview a summary of posted points and one offer. No messages are sent.</p><div class="box">240 neighborhood points this month<p>'+ (ranked()[0]?.name||'No offers')+'</p></div>'+['Weekly','Monthly','Off'].map(t=>line('frequency:'+t,t,s.digest===t?'Check':'CalendarDays')).join(''));break
+case 'frequency':s.digest=k;toast('Rewards digest · '+k);break
+case 'menu':pop.innerHTML='<div class="overlay" style="background:transparent"><div class="menu">'+[['near','Navigation','Near me'],['myhome','House','Home'],['saved','Bookmark','Saved']].map(([a,i,l],j)=>B(a,I(i,16)+'<span class="grow">'+l+'</span>'+((s.page==='saved'?2:s.near?0:1)===j?I('Check',16):''))).join('')+'</div></div>';break
+case 'near':case 'loc':modal('Choose a location','<p>Use a sample location or choose an area manually. Your device location stays private.</p>'+line('area:0','Use sample location','Navigation')+'<input class="field" id="area" placeholder="Search neighborhoods" aria-label="Search neighborhoods">'+areas.map((n,j)=>line('area:'+j,n,'MapPin')).join('')+B('remove','Remove location','link block'));break
+case 'remove':case 'area':s.area=a==='remove'?-1:id;if(s.area<0)v.close=false;s.near=a==='area';if(s.page==='saved')act('home');else render(true);toast(a==='remove'?'Location removed':area()+' selected');break
+case 'myhome':s.near=false;s.area=0;act('home');break
+case 'privacy':modal('Spending insights','<p>Use sample purchase history to find places you already visit. No real transactions are accessed. Turn this off anytime in your profile.</p>'+P('consent',s.history?'Turn off spending insights':'Use sample history')+B('prefs','Use my interests instead','link block'));break
+case 'consent':s.history=!s.history;s.hidden=s.hidden.filter(x=>x!==3);act('home');toast(s.history?'Your familiar places are now shown first.':'Using your interests only.');break
+case 'prefs':draft=[...s.prefs];go('prefs',{goal:s.goal});break
+case 'interest':draft=draft.includes(k)?draft.filter(x=>x!==k):[...draft,k];render(true);break
+case 'apply':s.prefs=[...draft];s.goal=v.goal;act('home');toast('Interests saved');break
+case 'save':s.saved=saved(id)?s.saved.filter(x=>x!==id):[id,...s.saved];render(true);toast(saved(id)?'Saved to your rewards':'Removed from saved rewards');break
+case 'explore':go('list',{cat:id===0&&!s.prefs.length&&!s.history?'':data[id].cat});break
+case 'fitness':go('list',{cat:'Fitness'});break
+case 'map':case 'list':case 'saved':case 'status':go(a);break
+case 'view':s.page=s.page==='list'?'map':'list';render();break
+case 'filters':modal('Filter rewards',line('high','3X points or more',v.high?'Check':'Plus')+line('close','Within 0.5 mi',v.close?'Check':'Plus')+line('curated','Curated by your concierge',v.curated?'Check':'Plus')+B('clear','Clear filters','link block'));break
+case 'high':case 'close':case 'curated':v[a]=!v[a];render();break
+case 'cat':v.cat=v.cat===k?'':k;render();break
+case 'clear':v={};render();break
+case 'pin':v.id=id;render();break
+case 'detail':case 'choose':go('detail',{id});break
+case 'compare':go('compare',{id});break
+case 'date':v.day=id;render(true);break
+case 'more':v.more=!v.more;render(true);break
+case 'enroll':s.enrolled=true;render(true);toast('Enrolled at Northside Pilates');break
+case 'pay':if(v.amount===''||+v.amount<=0||+v.amount>99999){toast('Enter a purchase amount between $0.01 and $99,999.');return}
+case 'review':go('review',{...v});break
+case 'mode':v.mode=v.mode===k?'':k;render(true);break
+case 'confirm':{let t=totals(d);s.credit-=t.credit;s.points-=t.pts;s.book.unshift({...t,id:d.id,when:bookable(d)?time(d):'Today'});stack=[];s.page='done';render();break}
+case 'tab':v.tab=k;render();break
+case 'calendar':modal('Your bookings',s.book.filter(x=>bookable(data[x.id])).map(receipt).join('')||'<p>No upcoming bookings.</p>'+P('fitness','Explore classes'));break
+case 'receipt':modal('Transaction details',receipt(s.book[id])+'<p>Eligible points post after the purchase settles.</p>');break
+case 'posted':modal('Franklin Coffee','<div class="box space">Greenpoint · Today'+row('Bilt Palladium','$6.00')+row('2X points','12 pts posted')+'</div>');break
+case 'missing':modal('Missing a reward?','<p>Check that you paid with an eligible card at the participating branch. Pending points appear after the payment settles. If a posted purchase is missing, keep your receipt for support.</p>');break
+case 'savings':modal('Everyday savings','<p>Posted discounts this month, separate from points.</p><div class="box space">'+row('Willow Market','$4.00')+(v.routine?'':row('Spend $50 offer','$5.00'))+row('Total saved',v.routine?'$4.00':'$9.00')+'</div>'+P('routine',v.routine?'Show all':'Exclude extra spending'));break
+case 'routine':v.routine=!v.routine;act('savings');break
+case 'feedback':modal('Hide '+data[id].name+'?','<p>This place will disappear from recommendations for this session.</p>'+['Too far away','Not relevant','Poor value'].map(t=>line('hide:'+id,t,'Minus')).join(''));break
+case 'hide':s.hidden.push(id);if(s.page==='detail')back();else render(true);toast(row('Recommendation hidden',B('undo:'+id,'Undo','link')));break
+case 'undo':s.hidden=s.hidden.filter(x=>x!==id);render(true);toast('Recommendation restored');break
+case 'wallet':modal('Your wallet',line('status','Bilt Points · '+fmt(s.points),'Gift')+line('cards',cards[s.card],'CreditCard')+line('saved','Saved rewards','Bookmark'));break
+case 'cards':modal('Choose a card',cards.map((t,j)=>line('card:'+j,t,s.card===j?'Check':'CreditCard')).join(''));break
+case 'card':s.card=id;toast(cards[id]+' selected');break
+case 'travel':modal('Travel rewards','<p>You have '+fmt(s.points)+' points available toward travel.</p>'+P('status','View rewards'));break
+case 'concierge':modal('Concierge services',line('list','Explore rewards','Search')+line('fitness','Book a class','Dumbbell')+line('dining','Book a reservation','Utensils')+line('prefs','Your interests','Heart')+line('privacy','Find familiar places','Coffee'));break
+case 'dining':go('list',{cat:'Dining'});break
+}}
+document.addEventListener('click',e=>{if(e.target.classList.contains('overlay')){pop.innerHTML='';return}let el=e.target.closest('[data-do]');if(!el)return;let [a,k]=el.dataset.do.split(':');notice.innerHTML='';if(a==='back')back();else act(a,k)})
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(!document.body.classList.contains('folded')&&(compact.matches||e.target.closest('#guide')))showTasks(false);else back()}if(e.key==='Enter'&&e.target.id==='query')e.target.blur()})
+document.addEventListener('change',e=>{let {id,value}=e.target;if(id==='card'){s.card=e.target.selectedIndex;render(true)}if(id==='goal')v.goal=value;if(id==='other'){v.other=+value;render(true)}})
+document.addEventListener('input',e=>{let {id,value}=e.target;if(id==='query'){v.q=value;let pos=e.target.selectionStart;render();$('#query').focus({preventScroll:true});$('#query').setSelectionRange(pos,pos)}if(id==='spend'){v.amount=value;$('#estimate').textContent=estimateText(data[v.id],value)}if(id==='area')document.querySelectorAll('#area ~ .line').forEach(el=>el.style.display=el.textContent.toLowerCase().includes(value.toLowerCase())?'':'none')})
+document.addEventListener('wheel',e=>{let rail=e.target.closest('.rail,.chips');if(rail&&Math.abs(e.deltaY)>Math.abs(e.deltaX)&&rail.scrollWidth>rail.clientWidth){let before=rail.scrollLeft;rail.scrollLeft+=e.deltaY;if(before!==rail.scrollLeft)e.preventDefault()}},{passive:false})
+let drag=null,settling=false,blockTap=false
+const motion=()=>matchMedia('(prefers-reduced-motion: reduce)').matches
+function startDrag(e,p){
+ const sheet=e.target.closest('.sheet'),rail=e.target.closest('.rail')
+ if(!sheet||settling||(!rail&&s.page!=='home'))return
+ blockTap=false
+ drag={sheet,rail,x:p.clientX,y:p.clientY,t:performance.now(),scale:main.getBoundingClientRect().width/402,start:rail?.scrollLeft||0,top:main.scrollTop<=0,dx:0,dy:0}
+}
+function moveDrag(e,p){
+ const g=drag;if(!g)return
+ const dx=(p.clientX-g.x)/g.scale,dy=(p.clientY-g.y)/g.scale
+ if(!g.axis){
+  if(Math.max(Math.abs(dx),Math.abs(dy))<6)return
+  if(Math.abs(dx)>Math.abs(dy)&&g.rail){
+   g.axis='x';g.rail.style.scrollSnapType='none'
+  }else if(g.top&&dy>Math.abs(dx)&&s.page==='home'){
+   g.axis='y'
+   const layer=document.createElement('div')
+   layer.className='reveal';layer.inert=true;layer.innerHTML=discover(true)
+   main.insertBefore(layer,g.sheet);g.layer=layer
+   main.style.overflow='hidden'
+   g.sheet.style.boxShadow='0 -5px 24px #0003'
+  }else{drag=null;return}
+ }
+ if(e.cancelable)e.preventDefault()
+ blockTap=true;g.dx=dx;g.dy=Math.max(0,dy)
+ if(g.axis==='x')g.rail.scrollLeft=g.start-dx
+ else{
+  g.sheet.style.transform='translateY('+g.dy+'px)'
+  extra.style.opacity=Math.max(0,1-g.dy/145)
+  g.layer.style.opacity=Math.min(1,g.dy/80)
+ }
+}
+function endDrag(cancel=false){
+ const g=drag;drag=null;if(!g?.axis)return
+ const dt=performance.now()-g.t
+ setTimeout(()=>blockTap=false,350)
+ if(g.axis==='x'){
+  const r=g.rail,step=r.firstElementChild.offsetWidth+14
+  const advance=!cancel&&(Math.abs(g.dx)>48||(dt<290&&Math.abs(g.dx)>18))
+  const index=Math.round(g.start/step)-(advance?Math.sign(g.dx):0)
+  r.style.scrollSnapType=''
+  r.scrollTo({left:Math.max(0,index*step),behavior:motion()?'instant':'smooth'})
+  return
+ }
+ settling=true
+ const open=!cancel&&(g.dy>105||(dt<310&&g.dy>40))
+ const duration=motion()?0:220
+ g.sheet.style.transition='transform '+duration+'ms ease-out'
+ g.sheet.style.transform='translateY('+(open?760:0)+'px)'
+ for(const element of [g.layer,extra])element.style.transition='opacity '+duration+'ms'
+ g.layer.style.opacity=open?1:0;extra.style.opacity=open?0:1
+ setTimeout(()=>{
+  settling=false;g.layer.remove();g.sheet.style.cssText='';extra.style.cssText='';main.style.overflow=''
+  if(open&&g.sheet.isConnected)go('map')
+ },duration)
+}
+main.addEventListener('touchstart',e=>{if(e.touches.length===1)startDrag(e,e.touches[0]);else endDrag(true)},{passive:true})
+main.addEventListener('touchmove',e=>{if(e.touches.length===1)moveDrag(e,e.touches[0])},{passive:false})
+main.addEventListener('touchend',()=>endDrag())
+main.addEventListener('touchcancel',()=>endDrag(true))
+main.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&e.button===0)startDrag(e,e)})
+window.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&drag){if(e.buttons&1)moveDrag(e,e);else endDrag(true)}})
+window.addEventListener('pointerup',e=>{if(e.pointerType==='mouse')endDrag()})
+window.addEventListener('blur',()=>endDrag(true))
+document.addEventListener('click',e=>{if(blockTap&&e.detail){e.preventDefault();e.stopImmediatePropagation();blockTap=false}},true)
+
+const tasks=[
+ ['Discover nearby rewards','You’re planning to go out for dinner tonight and would like to earn rewards at a restaurant near your home. Find a restaurant that interests you and determine how many points you could earn.'],
+ ['Personalize your recommendations','You’ve recently become interested in fitness and coffee shops. You’d like Bilt to recommend more opportunities that match these interests. Show me how you would do that.'],
+ ['Save and revisit an offer','You come across a fitness class at Swish House that interests you, but you’re not ready to book it. Save it for later. Now imagine it’s a few days later and you want to find that offer again.'],
+ ['Evaluate the financial value of a reward','You want to attend a fitness class and have a budget of $35. Find two fitness studios, compare their costs and rewards, and decide which one you would choose. Continue through checkout and determine how much you would actually pay.'],
+ ['Track rewards and progress','You’ve recently made several purchases using Bilt and want to understand whether you’re benefiting from the program. Find out how many points you have available, review your recent activity, and determine how close you are to reaching the next membership tier.']
+]
+let currentTask=0
+const panelIcon='<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M9 4v16"/></svg>'
+const compact=matchMedia('(max-width:799px)')
+function showTasks(open){
+ document.body.classList.toggle('folded',!open)
+ $('#stage').inert=compact.matches&&open
+ $('#showGuide').setAttribute('aria-expanded',open)
+ fitPhone()
+ if(open)$('#taskList .active')?.scrollIntoView({block:'nearest'})
+}
+function selectTask(i){
+ currentTask=i
+ const label='Task '+(i+1)+' of 5'
+ $('#stepLabel').textContent=label
+ $('#showGuide').innerHTML=panelIcon+label
+ $('.meter').innerHTML=tasks.map((_,j)=>'<i class="'+(j<=i?'filled':'')+'"></i>').join('')
+ $('#taskList').innerHTML=tasks.map(([name,scenario],j)=>`<section class="task ${j===i?'active':''}"><button data-task="${j}" aria-label="Task ${j+1}. ${name}" aria-expanded="${j===i}" aria-controls="scenario${j}"><span class="num">${j+1}</span><span class="grow">${name}</span>${I(j===i?'ChevronDown':'ChevronRight',16)}</button><p id="scenario${j}" ${j===i?'':'hidden'}>${scenario}</p></section>`).join('')
+ $('#prevTask').disabled=i===0
+ $('#nextTask').textContent=i===4?'Finish':'Next task'
+ $('#taskList .active').scrollIntoView({block:'nearest'})
+}
+$('#taskList').onclick=e=>{let button=e.target.closest('[data-task]');if(button){selectTask(+button.dataset.task);$('#taskList .active button').focus({preventScroll:true})}}
+$('#prevTask').onclick=()=>selectTask(Math.max(0,currentTask-1))
+$('#nextTask').onclick=()=>currentTask===4?showTasks(false):selectTask(currentTask+1)
+$('#hideGuide').innerHTML=panelIcon
+$('#hideGuide').onclick=$('#shade').onclick=()=>showTasks(false)
+$('#showGuide').onclick=()=>showTasks(true)
+compact.addEventListener('change',()=>showTasks(!compact.matches))
+selectTask(0);showTasks(!compact.matches)
+
+render()
+</script></html>
